@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API CNE: Login y datos</title>
+    <!-- Bootstrap CDN-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- CSS -->
+     <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <div class="">
+            <h1 class="mb-5 text-center text-primary">API CNE: Login y datos</h1>
+            <div class="card p-4 mb-4">
+                <h3 class="mb-3 card-title">1.- Ingresa tus credenciales</h3>
+                <div class="mb-3">
+                    <label for="emailInput" class="form-label" >Email:</label>
+                    <input type="email" id="emailInput" class="form-control"  placeholder="usuario@ejemplo.cl" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="passwordInput" class="form-label" >Contraseña:</label>
+                    <input type="password" id="passwordInput" class="form-control" placeholder="***********" required>
+                </div>
+
+                <button type="button" id="loginBtn" class="btn btn-success btn-lg" >Obtener Token</button>
+
+                <div id="tokenResultado" class="alert d-none mt-4" role="alert">
+                    <strong>Token: </strong>
+                    <code id="tokenDisplay" class="text-break"></code>
+                </div>
+            </div>
+        </div>
+
+        <div id="dataSection" class="card p-4 mb-4">
+            <h3 class="mb-3 card-title">2.- Cargar tipos de combustibles</h3>
+            <div class="input-group mb-3">
+                <input type="text" id="tokenInput" class="form-control" placeholder="Token Bearer" readonly>
+                <button type="button" class="btn btn-primary" id="cargarCombustibleBtn" disabled>Cargar combustible</button>
+            </div>
+            <div id="mensaje" class="alert d-none" role="alert">
+            </div>
+            <h4>Lista de combustibles</h4>
+            <ul id="listaCombustibles" class="list-group">
+                <li class="list-group-item text-muted">Aún no se han cargado datos.</li>
+            </ul>
+        </div>
+
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./js/scripts.js"></script>
+</body>
+</html>
